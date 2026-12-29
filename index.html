@@ -92,6 +92,12 @@ section{scroll-margin-top:20px}
 @media(max-width:760px){.shell{width:calc(100% - 38px)}.header{height:auto;padding:17px 0 16px;align-items:flex-start;flex-direction:column;gap:12px}.brand{font-size:16px}.brand span{font-size:13px}nav{gap:15px}nav a{font-size:13px}.hero{display:flex;flex-direction:column;align-items:stretch;gap:4px;padding:32px 0 20px}.hero h1{font-size:clamp(39px,8.9vw,60px);margin:12px 0 13px}.hero p{font-size:17px;line-height:1.6}.hero-art{min-height:0;max-width:420px;width:100%;margin:0 auto}.hero-art svg{max-height:242px}.art-caption{font-size:9px;bottom:0}.thesis{display:block;padding:28px 0 31px}.thesis .section-title p{font-size:16px}.thesis-right{margin-top:17px}.thesis-right p{font-size:16px;line-height:1.6}.chips{gap:7px;margin:16px 0}.chips a{padding:7px 9px;font-size:13px}.portfolio{padding:30px 0 34px}.portfolio-heading{margin-bottom:17px}.portfolio-heading .count{font-size:10px}.section-title h2{font-size:32px}.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}.company:nth-child(7){grid-column:2/span 2}.turnstay-logo{font-size:19px;gap:5px}.turnstay-logo svg{width:29px;height:29px}.company{padding:12px 11px 13px;border-radius:7px}.company-meta{font-size:10px}.stage{font-size:9px;padding:3px 5px}.logo-tile{height:77px;padding:12px;margin:10px 0 11px}.logo-tile img{max-height:54px}.company h3{font-size:16px}.company p{font-size:13px;line-height:1.4}.footer{padding:19px 0 22px;align-items:flex-start;flex-direction:column;gap:7px}}
 @media(max-width:365px){.shell{width:calc(100% - 32px)}.grid{grid-template-columns:1fr}.company,.company:nth-child(5),.company:nth-child(7){grid-column:1}.company{padding:15px}.logo-tile{height:88px}.hero h1{font-size:36px}.portfolio-heading .count{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+/* Dark-card portfolio: the original screenshot whites blend away, while dark marks get a light treatment. */
+.logo-tile{background:none;border-radius:0;padding:7px 16px;overflow:visible}
+.logo-tile img{mix-blend-mode:screen;filter:invert(1) hue-rotate(180deg);}
+.turnstay-logo{mix-blend-mode:normal;color:#f5ebdc}
+@media(max-width:760px){.logo-tile{padding:7px 8px}}
 </style>
 </head>
 <body>
